@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUFAIR SMANSAKU 2026 | Astrafera</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="mode-planning">
+
+    <!-- Background Orbs -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Floating Liquid Glass Navbar -->
+    <nav class="navbar glass-panel">
+        <div class="brand">
+            <img src="img/logosmansa.png" alt="Logo SMAN 1 Kuningan" class="nav-logo">
+            <img src="img/Logo OSIS.png" alt="Logo OSIS Astrafera" class="nav-logo">
+            <div class="brand-text">
+                <span class="brand-title">EDUFAIR 2026</span>
+                <span class="brand-sub">SMANSAKU × ASTRAFERA</span>
+            </div>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <!-- Link Mode Perencanaan -->
+            <li class="only-planning"><a href="#perencanaan">Beranda</a></li>
+            <li class="only-planning"><a href="#struktur">Kepanitiaan</a></li>
+
+            <!-- Link Mode Acara (Muncul Setelah Kode Benar) -->
+            <li class="only-event"><a href="#beranda">Beranda</a></li>
+            <li class="only-event"><a href="#tentang">Tentang</a></li>
+            <li class="only-event"><a href="#kampus">Kampus</a></li>
+            <li class="only-event"><a href="#bazaar">Bazaar</a></li>
+            <li class="only-event"><a href="#jadwal">Rundown</a></li>
+            <li class="only-event"><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button id="previewActionBtn" class="nav-preview-btn" type="button" title="Buka Preview Acara">
+                <span class="preview-icon" id="previewBtnIcon">🔒</span>
+                <span class="preview-label" id="previewBtnLabel">Preview</span>
+            </button>
+            <button id="themeToggle" class="theme-btn" type="button" aria-label="Ganti Tema" title="Ganti Mode Terang/Gelap">🌙</button>
+            <button id="mobileMenu" class="menu-toggle" type="button" aria-label="Buka Menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         VIEW 1: HALAMAN PERENCANAAN (DEFAULT)
+         ========================================== -->
+    <main id="planningView">
+        <header id="perencanaan" class="hero">
+            <div class="container">
+                <div class="hero-card glass-panel reveal visible">
+                    <div class="hero-logos">
+                        <img src="img/logosmansa.png" alt="SMAN 1 Kuningan">
+                        <span class="divider">×</span>
+                        <img src="img/Logo OSIS.png" alt="OSIS Astrafera">
+                    </div>
+                    <span class="pill-badge">Tahap Perencanaan • Draft Website</span>
+                    <h1>EDUFAIR <span class="text-gradient">SMANSAKU 2026</span></h1>
+                    <p>Website acara saat ini masih dalam tahap persiapan dan penyempurnaan oleh <strong>SMA Negeri 1 Kuningan</strong> bersama <strong>OSIS Astrafera 2026/2027</strong>. Sementara waktu, silakan lihat struktur kepanitiaan di bawah ini.</p>
+
+                    <div class="hero-meta">
+                        <div class="meta-chip glass-chip">📍 SMA Negeri 1 Kuningan</div>
+                        <div class="meta-chip glass-chip">🛠️ Status: Perencanaan</div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#struktur" class="btn-liquid-primary">Lihat Kepanitiaan</a>
+                        <button type="button" class="btn-liquid-secondary btn-trigger-unlock">🔒 Buka Tampilan Acara</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section id="struktur" class="section">
+            <div class="container">
+                <div class="section-header reveal visible">
+                    <h2>Struktur Kepanitiaan</h2>
+                    <p>Susunan panitia pelaksana EDUFAIR SMANSAKU 2026.</p>
+                </div>
+
+                <!-- Pengurus Inti -->
+                <div class="sub-section-label reveal visible">Pengurus Inti</div>
+                <div class="core-grid" id="coreCommitteeContainer">
+                    <!-- Dimuat otomatis oleh JavaScript -->
+                </div>
+
+                <!-- Keterangan Kadiv -->
+                <div class="legend-wrap reveal visible">
+                    <span class="legend-chip glass-chip">
+                        <span class="kadiv-badge">K</span> = Kadiv (Kepala Divisi)
+                    </span>
+                </div>
+
+                <!-- Divisi Kepanitiaan -->
+                <div class="sub-section-label reveal visible">Divisi Pelaksana</div>
+                <div class="division-grid" id="divisionContainer">
+                    <!-- Dimuat otomatis oleh JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         VIEW 2: TAMPILAN UTAMA ACARA (TERKUNCI KODE)
+         ========================================== -->
+    <div id="eventView" hidden>
+        <!-- Banner info mode preview -->
+        <div class="container preview-banner-wrap">
+            <div class="preview-banner glass-panel">
+                <span>🔓 <strong>Mode Preview Draft</strong> — Tampilan utama EDUFAIR sedang terbuka untuk peninjauan panitia.</span>
+                <button type="button" class="btn-lock-inline" id="lockFromBanner">Kunci Kembali</button>
+            </div>
+        </div>
+
+        <!-- Hero Section -->
+        <header id="beranda" class="hero">
+            <div class="container">
+                <div class="hero-card glass-panel reveal">
+                    <div class="hero-logos">
+                        <img src="img/logosmansa.png" alt="SMAN 1 Kuningan">
+                        <span class="divider">×</span>
+                        <img src="img/Logo OSIS.png" alt="OSIS Astrafera">
+                    </div>
+                    <span class="pill-badge">Campus Expo & Culinary Bazaar</span>
+                    <h1>EDUFAIR <span class="text-gradient">SMANSAKU 2026</span></h1>
+                    <p>Diselenggarakan oleh <strong>SMA Negeri 1 Kuningan</strong> bersama <strong>OSIS Astrafera 2026/2027</strong>. Temukan kampus impianmu, raih wawasan jurusan, dan nikmati keseruan bazaar jajanan!</p>
+
+                    <div class="hero-meta">
+                        <div class="meta-chip glass-chip" id="eventDateLabel">📅 Segera Hadir 2026</div>
+                        <div class="meta-chip glass-chip">📍 SMA Negeri 1 Kuningan</div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#kampus" class="btn-liquid-primary">Jelajahi Kampus</a>
+                        <a href="#jadwal" class="btn-liquid-secondary">Lihat Rundown</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tentang Acara -->
+        <section id="tentang" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Tentang Acara</h2>
+                    <p>Kolaborasi spesial untuk mempersiapkan langkah masa depan siswa SMANSAKU.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="glass-panel stat-card reveal">
+                        <h3>PTN & PTS</h3>
+                        <p>Berbagai universitas ternama & sekolah kedinasan membuka stand konsultasi langsung.</p>
+                    </div>
+                    <div class="glass-panel stat-card reveal">
+                        <h3>Bazaar Jajanan</h3>
+                        <p>Area kuliner dengan beragam makanan berat, minuman segar, hingga camilan kekinian.</p>
+                    </div>
+                    <div class="glass-panel stat-card reveal">
+                        <h3>Astrafera '26</h3>
+                        <p>Dikelola secara kolaboratif oleh pihak sekolah dan OSIS angkatan Astrafera 2026/2027.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daftar Kampus -->
+        <section id="kampus" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Daftar Kampus & Stand</h2>
+                    <p>Klik kartu kampus untuk melihat detail jurusan & jalur masuk, atau klik <strong>♡</strong> untuk menyimpan incaranmu.</p>
+                </div>
+
+                <div class="filter-bar glass-panel reveal">
+                    <input type="text" id="searchKampus" placeholder="🔍 Cari nama kampus, kota, atau jurusan...">
+                    <select id="filterKategori">
+                        <option value="semua">Semua Kategori</option>
+                        <option value="PTN">PTN (Negeri)</option>
+                        <option value="PTS">PTS (Swasta)</option>
+                        <option value="Kedinasan">Sekolah Kedinasan</option>
+                    </select>
+                    <button id="btnFavOnly" class="fav-filter-btn" type="button">
+                        ♡ Favorit (<span id="favCount">0</span>)
+                    </button>
+                </div>
+
+                <div class="card-grid" id="kampusContainer">
+                    <!-- Dimuat otomatis oleh JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Bazaar Jajanan -->
+        <section id="bazaar" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Area Bazaar Jajanan</h2>
+                    <p>Isi ulang energimu sambil berkeliling stand kampus!</p>
+                </div>
+                <div class="card-grid">
+                    <div class="glass-panel card reveal">
+                        <span class="tag tag-maroon">Makanan Berat</span>
+                        <h3>Kuliner Nusantara</h3>
+                        <p>Beragam menu makanan berat siap mengisi perut setelah sesi tanya jawab di stand kampus.</p>
+                    </div>
+                    <div class="glass-panel card reveal">
+                        <span class="tag tag-emerald">Minuman Segar</span>
+                        <h3>Pojok Es & Kopi</h3>
+                        <p>Pilihan minuman segar, es kekinian, hingga kopi untuk menemani siang hari di SMANSAKU.</p>
+                    </div>
+                    <div class="glass-panel card reveal">
+                        <span class="tag tag-gold">Camilan</span>
+                        <h3>Snack & Dessert</h3>
+                        <p>Aneka jajanan ringan dan dessert manis favorit siswa yang ramah di kantong.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Jadwal / Rundown -->
+        <section id="jadwal" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Rundown Acara</h2>
+                    <p>Catat waktunya agar tidak ketinggalan sesi seru!</p>
+                </div>
+                <div class="timeline glass-panel reveal">
+                    <div class="timeline-item">
+                        <span class="time">07.30 - 08.00</span>
+                        <div>
+                            <h3>Registrasi & Kedatangan</h3>
+                            <p>Presensi peserta dan persiapan pembukaan seluruh stand kampus serta bazaar.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="time">08.00 - 09.00</span>
+                        <div>
+                            <h3>Opening Ceremony</h3>
+                            <p>Sambutan Kepala Sekolah, Ketua OSIS Astrafera, dan pembukaan resmi acara.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="time">09.00 - 12.00</span>
+                        <div>
+                            <h3>Kunjungan Stand & Talkshow</h3>
+                            <p>Eksplorasi stand kampus, konsultasi jurusan, dan menikmati area bazaar jajanan.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="time">12.00 - 15.00</span>
+                        <div>
+                            <h3>Hiburan & Penutupan</h3>
+                            <p>Penampilan siswa, pembagian doorprize, dan penutupan EDUFAIR SMANSAKU 2026.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Accordion -->
+        <section id="faq" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Pertanyaan Umum (FAQ)</h2>
+                    <p>Beberapa info cepat seputar pelaksanaan EDUFAIR SMANSAKU 2026.</p>
+                </div>
+                <div class="faq-list glass-panel reveal" id="faqList">
+                    <div class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Apakah ada tiket masuk atau biaya untuk mengunjungi stand kampus?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Tidak ada biaya masuk untuk siswa SMANSAKU (silakan sesuaikan kebijakan panitia bila ada tiket umum untuk tamu luar sekolah).</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Bolehkah siswa kelas X dan XI ikut hadir?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Tentu boleh! Justru semakin awal mengenal jurusan dan jalur masuk perguruan tinggi, persiapan belajarnya akan semakin matang.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Bagaimana cara menyimpan daftar kampus yang ingin dikunjungi?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Cukup tekan ikon <strong>♡</strong> di sudut kartu kampus yang kamu minati. Daftar tersebut akan tersimpan otomatis di browser HP/laptop kamu dan bisa dibuka lewat tombol <strong>Favorit</strong>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" type="button">
+                            <span>Apakah di lokasi acara tersedia pembayaran non-tunai di stand bazaar?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Beberapa stand biasanya mendukung pembayaran digital, namun tetap disarankan menyiapkan uang tunai secukupnya untuk kelancaran transaksi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer glass-panel reveal visible">
+        <div class="footer-logos">
+            <img src="img/logosmansa.png" alt="Logo SMAN 1 Kuningan">
+            <img src="img/Logo OSIS.png" alt="Logo OSIS Astrafera">
+        </div>
+        <p>&copy; 2026 <strong>EDUFAIR SMANSAKU</strong> — SMA Negeri 1 Kuningan × OSIS Astrafera 2026/2027.</p>
+    </footer>
+
+    <!-- Modal Masukkan Kode Akses -->
+    <div class="modal-overlay" id="accessModal" aria-hidden="true">
+        <div class="modal-card modal-compact glass-panel" role="dialog" aria-modal="true" aria-labelledby="accessTitle">
+            <button class="modal-close" id="accessClose" type="button" aria-label="Tutup">&times;</button>
+            <div class="access-icon">🔒</div>
+            <h3 id="accessTitle">Buka Draft Tampilan Acara</h3>
+            <p class="modal-desc">Halaman utama acara masih dalam tahap perencanaan. Masukkan kode akses panitia untuk melihat preview.</p>
+
+            <form id="accessForm" class="access-form" autocomplete="off">
+                <div class="input-with-toggle">
+                    <input type="password" id="accessCodeInput" placeholder="Masukkan kode akses..." required>
+                    <button type="button" id="toggleCodeVisibility" class="eye-btn" aria-label="Tampilkan kode">👁️</button>
+                </div>
+                <p class="access-error" id="accessError" role="alert"></p>
+                <button type="submit" class="btn-liquid-primary btn-full">Buka Tampilan Acara</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Pop-up Detail Kampus -->
+    <div class="modal-overlay" id="kampusModal" aria-hidden="true">
+        <div class="modal-card glass-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" type="button" aria-label="Tutup">&times;</button>
+            <span class="tag" id="modalBadge">PTN</span>
+            <h3 id="modalTitle">Nama Kampus</h3>
+            <p class="modal-sub" id="modalCity">Kota</p>
+            <p class="modal-desc" id="modalDesc">Deskripsi kampus.</p>
+
+            <div class="modal-details">
+                <div class="modal-detail-box">
+                    <h4>🎓 Jurusan / Fakultas Populer</h4>
+                    <ul id="modalMajors"></ul>
+                </div>
+                <div class="modal-detail-box">
+                    <h4>🛣️ Jalur Masuk & Info</h4>
+                    <p id="modalPaths">-</p>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <span class="stand-loc-inline" id="modalStand">📍 Stand</span>
+                <button class="btn-modal-fav" id="modalFavBtn" type="button">♡ Simpan Favorit</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tombol Kembali ke Atas -->
+    <button id="backToTop" class="back-to-top glass-panel" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
