@@ -568,4 +568,6 @@ themeToggle.addEventListener("click", () => {
 // Inisialisasi awal
 renderKepanitiaan();
 simpanFavorit();
-tampilkanKampus(daf
+tampilkanKampus(daftarKampus);
+terapkanModeTampilan(isEventUnlocked);
+
